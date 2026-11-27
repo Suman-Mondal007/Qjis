@@ -1,0 +1,53 @@
+# ==============================================================================
+# Git Ignore - Howrah GIS QC & Digitization Project
+# ==============================================================================
+
+# QGIS Workspace & Lock Files
+*.qgz~
+*.qgs~
+*.bak
+*.tmp
+*.lck
+*.lock
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+.Python
+env/
+venv/
+ENV/
+
+# Temporary / Scratch Files
+scratch/
+tmp/
+*.swp
+*~
+
+# Operating System Metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Large Daily Backup Archives (keep lightweight git repo; backups stored locally)
+02_data/backups/*.zip
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Track core deliverables
+!02_data/*.gpkg
+!06_qgis_project/*.qgz
+!05_maps/*.pdf
+!05_maps/*.png
+!04_qc_output/*.html
+!04_qc_output/*.csv
+!04_qc_output/*.md
+!00_docs/*.qmd
+!00_docs/*.md
